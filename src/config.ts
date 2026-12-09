@@ -7,6 +7,7 @@ export const site = {
   tagline: 'Know where every piece of equipment is, and who has it.',
   contactEmail: 'daliaalymohamed@gmail.com',
   demoSubject: 'Demo request',
+  trialSubject: 'Free trial request',
   /**
    * Base of the scan links in the example QR codes. The app encodes
    * `<app address>/scan/<item code>` in every label, so the examples do the
@@ -20,4 +21,10 @@ export const site = {
 
 export const mailtoDemo = `mailto:${site.contactEmail}?subject=${encodeURIComponent(
   `${site.demoSubject} – ${site.name}`,
+)}`;
+
+export const mailtoTrial = `mailto:${site.contactEmail}?subject=${encodeURIComponent(
+  `${site.trialSubject} – ${site.name}`,
+)}&body=${encodeURIComponent(
+  'Company:\nWho will test it:\nComputer system (Windows, Mac or Linux):\nDo you already have a MongoDB database? (yes / no / not sure):\n',
 )}`;

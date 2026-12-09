@@ -261,7 +261,7 @@ export const faq = [
   {
     question: 'Can we host it ourselves, or do you host it?',
     answer:
-      'Either. You can run it yourself with a MongoDB database, on your own servers (Docker or Node.js) or on a cloud platform such as Vercel, or we can host and run it for you.',
+      'Either. You can run it yourself with a MongoDB database, on your own computer or server with Docker, or we can host and run it for you.',
   },
   {
     question: 'Who owns our data?',
@@ -296,15 +296,20 @@ export const faq = [
   {
     question: 'Can we get our information out?',
     answer:
-      'Yes. Every report and the audit log can be exported to Excel at any time.',
+      'Yes. Every report and the audit log can be exported to Excel at any time, and an administrator can download all of your data in one Excel file.',
   },
   {
     question: 'Can it carry our company name and logo?',
-    answer: 'Yes. Your name, logo, tagline and support email are all set in its configuration, with no code changes.',
+    answer: 'Yes. We set your name, logo, tagline and support email for you, with no code changes.',
+  },
+  {
+    question: 'Can we try it before we buy?',
+    answer:
+      'Yes, with a free 14-day trial. We send you the app and a setup guide. You run it yourself on your own computer or server with Docker and a MongoDB database, so your test data stays with you and never reaches us. The 14 days start the first time you run it, and every feature is included. When the trial ends the app stops, your data stays in your database, and an administrator can still export it. If you decide to buy, we send a license and you keep your data and settings.',
   },
   {
     question: 'How is it priced?',
     answer:
-      'It depends on how you want to run it and what you need. Contact us for a quote.',
+      'It depends on how you want to run it and what you need. The trial is free. Contact us for a quote.',
   },
 ];

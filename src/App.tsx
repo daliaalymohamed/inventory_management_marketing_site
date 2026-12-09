@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { mailtoDemo, site } from './config';
+import { mailtoDemo, mailtoTrial, site } from './config';
 import { faq, features, industries, screenshots, security, steps } from './data';
 import { ItemCard } from './components/ItemCard';
 
@@ -100,6 +100,9 @@ export default function App() {
               <div className="mt-7 flex flex-wrap gap-3">
                 <a className="btn" href={mailtoDemo}>
                   Book a demo
+                </a>
+                <a className="btn btn-ghost" href={mailtoTrial}>
+                  Try it free for 14 days
                 </a>
                 <a className="btn btn-ghost" href="#demo">
                   Watch the demo
@@ -299,9 +302,18 @@ export default function App() {
               Book a short online demo. Tell us what you track and we'll show you how{' '}
               {site.name} would handle it.
             </p>
-            <a className="btn px-7 py-3.5 text-[1.05rem]" href={mailtoDemo}>
-              Email us to book a demo
-            </a>
+            <div className="flex flex-wrap justify-center gap-3">
+              <a className="btn px-7 py-3.5 text-[1.05rem]" href={mailtoDemo}>
+                Email us to book a demo
+              </a>
+              <a className="btn btn-ghost px-7 py-3.5 text-[1.05rem]" href={mailtoTrial}>
+                Ask for a free trial
+              </a>
+            </div>
+            <p className="mt-[18px] text-muted">
+              Prefer to try it yourself? The free trial runs for 14 days on your own computer or
+              server. Setup takes about 15 minutes.
+            </p>
             <p className="mt-[18px] break-words text-muted">
               Or write to <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
             </p>
