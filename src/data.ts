@@ -300,7 +300,7 @@ export const faq = [
   },
   {
     question: 'Can it carry our company name and logo?',
-    answer: 'Yes. We set your name, logo, tagline and support email for you, with no code changes.',
+    answer: 'Yes, and you set it yourself. Put your company name, tagline and support email in the settings file and your logo and icons in a folder. Restart the app and it shows your branding everywhere, with no rebuild and no code changes.',
   },
   {
     question: 'Can we try it before we buy?',
